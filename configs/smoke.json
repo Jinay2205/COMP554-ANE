@@ -1,0 +1,15 @@
+{
+  "id": "smoke_fp16",
+  "workload": "chain",
+  "channels": 128,
+  "positions": 64,
+  "depth": 2,
+  "group": 2,
+  "precision": "fp16",
+  "operator": "conv",
+  "reuse": false,
+  "seed": 554,
+  "warmups": 3,
+  "samples": 10,
+  "artifact_dir": "results/smoke_graphs"
+}

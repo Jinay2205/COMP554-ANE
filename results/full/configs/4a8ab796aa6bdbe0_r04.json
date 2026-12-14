@@ -1,0 +1,18 @@
+{
+  "experiment": "transfer",
+  "workload": "ffn",
+  "channels": 256,
+  "hidden": 512,
+  "positions": 64,
+  "depth": 4,
+  "group": 4,
+  "precision": "fp16",
+  "operator": "conv",
+  "reuse": false,
+  "seed": 554,
+  "split": "transfer",
+  "warmups": 20,
+  "samples": 200,
+  "id": "4a8ab796aa6bdbe0",
+  "run": 4
+}

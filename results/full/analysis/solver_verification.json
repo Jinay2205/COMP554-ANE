@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "models": {
+    "fp16": {
+      "max_relative_prediction_difference_vs_scipy_nnls": 1.3382891093794447e-11
+    },
+    "w8a16": {
+      "max_relative_prediction_difference_vs_scipy_nnls": 1.4160855544563773e-11
+    }
+  }
+}

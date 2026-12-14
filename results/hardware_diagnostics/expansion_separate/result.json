@@ -1,0 +1,125 @@
+{
+  "weight_storage_bytes" : 131072,
+  "activation_buffer_bytes" : 32768,
+  "correctness_pass" : true,
+  "status" : "ok",
+  "median_kernel_ms" : 0.15079176425933838,
+  "dispatches_per_workload" : 2,
+  "median_end_to_end_ms" : 0.13499999046325684,
+  "backend" : "direct_ane",
+  "post_measurement_error" : {
+    "reference_l2" : 22.409373191572278,
+    "max_abs" : 0.0029296875,
+    "relative_l2" : 0.0041981601217374459,
+    "finite" : true
+  },
+  "useful_operations" : 8388608,
+  "ane_subtype" : "h17",
+  "load_ms" : 4.3415417671203613,
+  "weight_preparation_ms" : 0.56020843982696533,
+  "thermal_end" : 0,
+  "end_to_end_samples_ms" : [
+    0.18691658973693848,
+    0.13499999046325684,
+    0.12645840644836426
+  ],
+  "stage" : "complete",
+  "max_relative_l2_error" : 0.0041910672471071409,
+  "compile_ms" : 33.110875129699707,
+  "platform" : {
+    "cpu_count" : 10,
+    "os" : "Version 27.0.1 (Build 26A434)",
+    "chip" : "Apple M5",
+    "memory_bytes" : 17179869184,
+    "thermal_state" : 0,
+    "low_power_mode" : false
+  },
+  "schema_version" : 1,
+  "kernel_samples_ms" : [
+    0.15079176425933838,
+    0.14029181003570557,
+    0.15487504005432129
+  ],
+  "timestamp_utc" : "2026-12-12T20:26:08Z",
+  "useful_tops" : 0.055630412185992462,
+  "operation_count_convention" : "two operations per multiply-accumulate; excludes tanh and quantization",
+  "validation" : [
+    {
+      "pattern" : "bounded_random",
+      "implementation_error" : {
+        "reference_l2" : 22.409373191572278,
+        "max_abs" : 0.0029296875,
+        "relative_l2" : 0.0041981601217374459,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 22.409350815699717,
+        "max_abs" : 0.0028511285781860352,
+        "relative_l2" : 0.0041910672471071409,
+        "finite" : true
+      }
+    },
+    {
+      "pattern" : "zeros",
+      "implementation_error" : {
+        "reference_l2" : 0,
+        "max_abs" : 0,
+        "relative_l2" : 0,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 0,
+        "max_abs" : 0,
+        "relative_l2" : 0,
+        "finite" : true
+      }
+    },
+    {
+      "pattern" : "signed_ramp",
+      "implementation_error" : {
+        "reference_l2" : 35.969402720628501,
+        "max_abs" : 0.0029296875,
+        "relative_l2" : 0.0029535424623695029,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 35.968966819424459,
+        "max_abs" : 0.002909541130065918,
+        "relative_l2" : 0.0029439902137593662,
+        "finite" : true
+      }
+    },
+    {
+      "pattern" : "large_signed",
+      "implementation_error" : {
+        "reference_l2" : 50.058627795157015,
+        "max_abs" : 0.001953125,
+        "relative_l2" : 0.0014873353265023714,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 50.05636585513021,
+        "max_abs" : 0.0021756291389465332,
+        "relative_l2" : 0.0015050256148692669,
+        "finite" : true
+      }
+    }
+  ],
+  "config" : {
+    "id" : "expansion_separate",
+    "positions" : 64,
+    "samples" : 3,
+    "artifact_dir" : "\/Users\/jinayshah\/Desktop\/COMP554_Apple\/results\/hardware_diagnostics\/expansion_separate\/artifacts",
+    "workload" : "ffn",
+    "seed" : 554,
+    "channels" : 128,
+    "group" : 1,
+    "precision" : "fp16",
+    "depth" : 2,
+    "operator" : "conv",
+    "reuse" : false,
+    "warmups" : 1,
+    "hidden" : 256
+  },
+  "thermal_start" : 0
+}

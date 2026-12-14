@@ -1,0 +1,108 @@
+{
+  "weight_storage_bytes" : 262144,
+  "activation_buffer_bytes" : 8192,
+  "correctness_pass" : false,
+  "status" : "failed",
+  "dispatches_per_workload" : 4,
+  "backend" : "direct_ane",
+  "useful_operations" : 8388608,
+  "ane_subtype" : "h17",
+  "load_ms" : 13.43583345413208,
+  "weight_preparation_ms" : 2.1584999561309814,
+  "thermal_end" : 0,
+  "stage" : "validation",
+  "max_relative_l2_error" : 0.062332822383651253,
+  "compile_ms" : 95.393500089645386,
+  "platform" : {
+    "cpu_count" : 10,
+    "os" : "Version 27.0.1 (Build 26A434)",
+    "chip" : "Apple M5",
+    "memory_bytes" : 17179869184,
+    "thermal_state" : 0,
+    "low_power_mode" : false
+  },
+  "schema_version" : 1,
+  "timestamp_utc" : "2026-12-12T20:32:45Z",
+  "error" : "Hardware output does not match the numerical semantics within declared tolerances; timings rejected",
+  "operation_count_convention" : "two operations per multiply-accumulate; excludes tanh and quantization",
+  "validation" : [
+    {
+      "pattern" : "bounded_random",
+      "implementation_error" : {
+        "reference_l2" : 7.0071513327615467,
+        "max_abs" : 0.0394287109375,
+        "relative_l2" : 0.080280391790776701,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 6.9619508837355513,
+        "max_abs" : 0.033921301364898682,
+        "relative_l2" : 0.062332822383651253,
+        "finite" : true
+      }
+    },
+    {
+      "pattern" : "zeros",
+      "implementation_error" : {
+        "reference_l2" : 0,
+        "max_abs" : 0,
+        "relative_l2" : 0,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 0,
+        "max_abs" : 0,
+        "relative_l2" : 0,
+        "finite" : true
+      }
+    },
+    {
+      "pattern" : "signed_ramp",
+      "implementation_error" : {
+        "reference_l2" : 8.136044080090004,
+        "max_abs" : 0.03955078125,
+        "relative_l2" : 0.057711175072732046,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 8.1311082116298898,
+        "max_abs" : 0.03801339864730835,
+        "relative_l2" : 0.048353228880418896,
+        "finite" : true
+      }
+    },
+    {
+      "pattern" : "large_signed",
+      "implementation_error" : {
+        "reference_l2" : 9.1970120611940231,
+        "max_abs" : 0.02362060546875,
+        "relative_l2" : 0.044044602460497351,
+        "finite" : true
+      },
+      "reference_error" : {
+        "reference_l2" : 9.2162531724857892,
+        "max_abs" : 0.025471717119216919,
+        "relative_l2" : 0.04599700482740534,
+        "finite" : true
+      }
+    }
+  ],
+  "config" : {
+    "id" : "a7e203625b335649",
+    "positions" : 16,
+    "run" : 4,
+    "samples" : 200,
+    "experiment" : "main",
+    "workload" : "chain",
+    "seed" : 554,
+    "channels" : 128,
+    "group" : 4,
+    "precision" : "w8a8",
+    "depth" : 16,
+    "operator" : "conv",
+    "reuse" : false,
+    "split" : "train",
+    "warmups" : 20
+  },
+  "thermal_start" : 0
+}

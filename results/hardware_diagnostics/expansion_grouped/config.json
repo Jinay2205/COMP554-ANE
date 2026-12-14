@@ -1,0 +1,16 @@
+{
+  "id": "expansion_grouped",
+  "workload": "ffn",
+  "channels": 128,
+  "positions": 64,
+  "depth": 2,
+  "group": 2,
+  "precision": "fp16",
+  "operator": "conv",
+  "reuse": false,
+  "seed": 554,
+  "warmups": 1,
+  "samples": 3,
+  "artifact_dir": "/Users/jinayshah/Desktop/COMP554_Apple/results/hardware_diagnostics/expansion_grouped/artifacts",
+  "hidden": 256
+}

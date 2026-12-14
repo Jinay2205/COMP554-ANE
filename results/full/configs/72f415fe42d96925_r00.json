@@ -1,0 +1,17 @@
+{
+  "experiment": "main",
+  "workload": "chain",
+  "channels": 192,
+  "positions": 32,
+  "depth": 16,
+  "group": 16,
+  "precision": "w8a8",
+  "operator": "conv",
+  "reuse": false,
+  "seed": 554,
+  "split": "test",
+  "warmups": 20,
+  "samples": 200,
+  "id": "72f415fe42d96925",
+  "run": 0
+}

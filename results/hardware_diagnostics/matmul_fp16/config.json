@@ -1,0 +1,15 @@
+{
+  "id": "matmul_fp16",
+  "workload": "chain",
+  "channels": 128,
+  "positions": 64,
+  "depth": 2,
+  "group": 2,
+  "precision": "fp16",
+  "operator": "matmul",
+  "reuse": false,
+  "seed": 554,
+  "warmups": 1,
+  "samples": 3,
+  "artifact_dir": "/Users/jinayshah/Desktop/COMP554_Apple/results/hardware_diagnostics/matmul_fp16/artifacts"
+}

@@ -1,0 +1,17 @@
+{
+  "experiment": "memory",
+  "workload": "chain",
+  "channels": 1024,
+  "positions": 64,
+  "depth": 16,
+  "group": 16,
+  "precision": "w8a16",
+  "operator": "conv",
+  "reuse": true,
+  "seed": 554,
+  "split": "ablation",
+  "warmups": 20,
+  "samples": 200,
+  "id": "9cc50b4ec99c4ed9",
+  "run": 1
+}

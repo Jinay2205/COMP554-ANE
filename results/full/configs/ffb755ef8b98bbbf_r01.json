@@ -1,0 +1,17 @@
+{
+  "experiment": "mapping",
+  "workload": "chain",
+  "channels": 768,
+  "positions": 128,
+  "depth": 16,
+  "group": 16,
+  "precision": "fp16",
+  "operator": "conv",
+  "reuse": false,
+  "seed": 554,
+  "split": "ablation",
+  "warmups": 20,
+  "samples": 200,
+  "id": "ffb755ef8b98bbbf",
+  "run": 1
+}

@@ -1,0 +1,19 @@
+{
+  "recorded_after_collection": true,
+  "native_compiler": "Apple clang version 17.0.0 (clang-1700.4.4.1)\nTarget: arm64-apple-darwin27.0.0\nThread model: posix\nInstalledDir: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin",
+  "python_used_by_collection_script": "Python 3.13.5",
+  "paper_compiler": "Tectonic 0.17.0",
+  "python_packages": {
+    "numpy": "2.1.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0"
+  },
+  "compiler_flags": [
+    "-O2",
+    "-fobjc-arc",
+    "-framework Foundation",
+    "-framework IOSurface",
+    "-framework Accelerate"
+  ],
+  "note": "The collection manifest and raw process records are the primary evidence for hardware, OS, native source/executable hashes, configurations, and timing boundaries."
+}

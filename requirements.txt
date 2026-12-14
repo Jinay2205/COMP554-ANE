@@ -1,0 +1,2 @@
+# Needed for publication figures and the optional local Tectonic font adapter.
+matplotlib==3.10.0

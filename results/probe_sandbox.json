@@ -1,0 +1,170 @@
+{
+  "os" : "Version 27.0.1 (Build 26A434)",
+  "classes" : {
+    "_ANEInMemoryModelDescriptor" : {
+      "instance_methods" : [
+        "hash",
+        "init",
+        ".cxx_destruct",
+        "isEqual:",
+        "weights",
+        "hexStringIdentifier",
+        "networkTextHash",
+        "initWithNetworkText:weights:optionsPlist:isMILModel:",
+        "isEqualToInMemoryModelDescriptor:",
+        "isMILModel",
+        "networkText",
+        "optionsPlist",
+        "optionsPlistHash",
+        "perFileHashes",
+        "weightsHash"
+      ],
+      "available" : 1,
+      "class_methods" : [
+        "new",
+        "modelWithNetworkDescription:weights:optionsPlist:",
+        "modelWithMILText:weights:optionsPlist:"
+      ]
+    },
+    "_ANEIOSurfaceObject" : {
+      "instance_methods" : [
+        "description",
+        "initWithCoder:",
+        "ioSurface",
+        "startOffset",
+        "init",
+        ".cxx_destruct",
+        "dealloc",
+        "initWithIOSurface:startOffset:shouldRetain:",
+        "encodeWithCoder:"
+      ],
+      "available" : 1,
+      "class_methods" : [
+        "new",
+        "supportsSecureCoding",
+        "objectWithIOSurface:",
+        "createIOSurfaceWithWidth:pixel_size:height:",
+        "createIOSurfaceWithWidth:pixel_size:height:bytesPerElement:",
+        "objectWithIOSurface:startOffset:"
+      ]
+    },
+    "_ANERequest" : {
+      "instance_methods" : [
+        "setCompletionHandler:",
+        "validate",
+        "description",
+        "outputArray",
+        "inputIndexArray",
+        "sharedEvents",
+        "completionHandler",
+        "procedureIndex",
+        "setSharedEvents:",
+        "initWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:sharedEvents:transactionHandle:",
+        "perfStatsArray",
+        "transactionHandle",
+        "weightsBuffer",
+        ".cxx_destruct",
+        "perfStats",
+        "ioSurfacesCount",
+        "inputArray",
+        "outputIndexArray",
+        "initWithVirtualModel:",
+        "setTransactionHandle:",
+        "setPerfStats:"
+      ],
+      "available" : 1,
+      "class_methods" : [
+        "requestWithInputs:inputIndices:outputs:outputIndices:procedureIndex:",
+        "requestWithInputs:inputIndices:outputs:outputIndices:perfStats:procedureIndex:",
+        "requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:",
+        "requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:sharedEvents:",
+        "requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:perfStats:procedureIndex:sharedEvents:transactionHandle:",
+        "requestWithInputs:inputIndices:outputs:outputIndices:weightsBuffer:procedureIndex:"
+      ]
+    },
+    "_ANEDeviceInfo" : {
+      "instance_methods" : [
+
+      ],
+      "available" : 1,
+      "class_methods" : [
+        "buildVersion",
+        "productName",
+        "aneSubType",
+        "aneArchitectureType",
+        "isExcessivePowerDrainWhenIdle",
+        "isInternalBuild",
+        "isBootArgPresent:",
+        "isBoolBootArgSetTrue:",
+        "aneSubTypeVariant",
+        "isVirtualMachine",
+        "bootArgs",
+        "numANECores",
+        "aneSubTypeAndVariant",
+        "numANEs",
+        "hasANE",
+        "precompiledModelChecksDisabled",
+        "aneSubTypeProductVariant",
+        "aneBoardType"
+      ]
+    },
+    "_ANEInMemoryModel" : {
+      "instance_methods" : [
+        "setModel:",
+        "descriptor",
+        "model",
+        "queueDepth",
+        "modelURL",
+        "setModelAttributes:",
+        "programHandle",
+        "setProgramHandle:",
+        "program",
+        "sharedConnection",
+        "setState:",
+        "init",
+        "setIntermediateBufferHandle:",
+        "setPerfStatsMask:",
+        ".cxx_destruct",
+        "dealloc",
+        "perfStatsMask",
+        "setProgram:",
+        "setQueueDepth:",
+        "setDescriptor:",
+        "string_id",
+        "intermediateBufferHandle",
+        "modelAttributes",
+        "setModelURL:",
+        "state",
+        "evaluateWithQoS:options:request:error:",
+        "loadWithQoS:options:error:",
+        "unloadWithQoS:error:",
+        "hexStringIdentifier",
+        "purgeCompiledModel",
+        "compileWithQoS:options:error:",
+        "compiledModelExists",
+        "compilerOptionsFileName",
+        "compilerOptionsWithOptions:isCompiledModelCached:",
+        "initWithDesctiptor:",
+        "isMILModel",
+        "localModelPath",
+        "mapIOSurfacesWithRequest:cacheInference:error:",
+        "perFileHashes",
+        "saveModelFiles",
+        "setCompilerOptionsFileName:",
+        "setPerFileHashes:",
+        "unmapIOSurfacesWithRequest:"
+      ],
+      "available" : 1,
+      "class_methods" : [
+        "new",
+        "initialize",
+        "inMemoryModelWithDescriptor:"
+      ]
+    }
+  },
+  "physical_memory_bytes" : 17179869184,
+  "framework_loaded" : 1,
+  "processor_count" : 10,
+  "chip" : "Apple M5",
+  "iosurface_created" : 0
+}

@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "recorded_processes": 440,
+  "planned_processes": 440,
+  "accepted_processes": 220,
+  "accepted_configurations": 44,
+  "stable_status_configurations": 88,
+  "failed_processes": 220,
+  "native_source_hash_matches": true,
+  "native_binary_hash_matches": true,
+  "timing_arrays_and_validation_checked": true,
+  "summary_medians_reproduced": true
+}

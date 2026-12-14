@@ -1,0 +1,64 @@
+# macOS and Python housekeeping
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+
+# Compiler caches, system fonts, rendered review pages and temporary builds.
+# Preserve the exact small collection binaries required by the data audit.
+/build/*
+!/build/ane_bench
+!/build/ane_probe
+
+# Keep measured evidence; omit development/synthetic scratch campaigns.
+/results/*
+!/results/full/
+!/results/hardware_diagnostics/
+!/results/probe_local.json
+!/results/probe_sandbox.json
+!/results/smoke_local.json
+
+# LaTeX intermediates; keep report PDFs, source and publication figures.
+*.aux
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+/final_report/main.log
+/preliminary_report/main.log
+
+# Packaged duplicates belong in GitHub Releases, if needed.
+/*.zip
+
+# Professor-provided assignment handout.
+/Hacking the M4 Apple Neural Engine.pdf
+
+# Keep the public repository focused on code and experimental evidence.
+/final_report/
+/preliminary_report/
+/SUBMISSION_MANIFEST.json
+/docs/FINAL_RUBRIC_CHECK.md
+/docs/REVIEW_CHANGES.md
+/scripts/build_paper.sh
+/scripts/prepare_paper.py
+/scripts/prepare_smallcaps.py
+/scripts/setup_tex.sh
+/scripts/package_submission.py
+/scripts/extended_analysis.py
+/scripts/supplementary_figures.py
+/scripts/run_local.sh
+*.tex
+*.cls
+*.fd
+# Omit layout-oriented graphics; benchmark plotting code remains available.
+/results/full/analysis/figures/

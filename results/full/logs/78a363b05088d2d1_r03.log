@@ -1,0 +1,1 @@
+compile_load: ANE compilation failed: Error Domain=com.apple.appleneuralengine Code=10 "verifyBundleAtPath: invalid model" UserInfo={NSLocalizedDescription=verifyBundleAtPath: invalid model}
